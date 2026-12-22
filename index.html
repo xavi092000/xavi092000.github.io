@@ -603,6 +603,20 @@
       transform: none !important;
     }
 
+  
+    .flagship { display:grid; grid-template-columns: 1.7fr 1fr; gap:24px; align-items:center; background:linear-gradient(110deg,#10233a,#071731); border:1px solid #2f6084; padding:clamp(18px,3vw,38px); border-radius:var(--radius); margin:24px 0; scroll-margin-top:90px }
+    .flagship h3 {font-size:clamp(26px,3vw,40px);line-height:1.13;margin:16px 0}
+    .flagship p {font-size:16px;line-height:1.58;color:#d4e4f2;margin:12px 0}
+    .flagship .scope,.flagship .fr-link {font-size:14px;color:#81eadc}
+    .flagship .actions {align-items:center}
+    .flagship .btn {text-align:center;padding:12px}
+    .study-art img {display:block;width:100%;height:265px;object-fit:contain;margin:0 auto 18px}
+    .study-art div {display:flex;justify-content:space-around;gap:8px;flex-wrap:wrap;text-align:center}
+    .study-art a {font-size:14px;color:#cadbea;text-decoration:none}
+    .study-art a:hover {text-decoration:underline}
+    .study-art strong {display:block;font-size:26px;color:var(--accent)}
+    @media(max-width:880px){.flagship{grid-template-columns:1fr}.study-art img{display:none}.flagship .btn{width:100%}}
+
   </style>
 </head>
 
@@ -635,13 +649,13 @@
 
           <div class="actions">
             <a class="btn btn-primary" href="https://github.com/xavi092000" target="_blank" rel="noopener noreferrer">Explore GitHub</a>
-            <a class="btn btn-secondary" href="Felix_Brillant_Executive_CV2026.pdf" target="_blank" rel="noopener noreferrer">Archived resume PDF</a>
+            <a class="btn btn-secondary" href="#enterprise-agentic-ai">Featured AI study</a>
             <a class="btn btn-secondary" href="https://www.linkedin.com/in/felix-brillant-27b890113/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           </div>
 
           <div class="hero-stats">
             <div class="stat"><strong>&lt;5s</strong><span>Real-time decision latency target</span></div>
-            <div class="stat"><strong>6</strong><span>Engineering projects</span></div>
+            <div class="stat"><strong>8</strong><span>Engineering projects</span></div>
             <div class="stat"><strong>AWS</strong><span>Cloud-native architecture</span></div>
             <div class="stat"><strong>IaC</strong><span>Terraform-driven delivery</span></div>
           </div>
@@ -655,14 +669,27 @@
       <section id="platforms">
         <div class="section-kicker">Featured Platforms</div>
         <h2 class="section-title">Data and AI projects built around decisions.</h2>
-        <p class="section-intro">
-          These portfolio projects explore different dimensions of data and AI engineering:
-          real-time AI, cloud financial intelligence, quantitative research, decision intelligence,
-          data engineering, and evidence-grounded agentic systems.
-        </p>
+        <article class="flagship" id="enterprise-agentic-ai">
+          <div>
+            <div class="platform-index">Independent case study · Wealth management</div>
+            <h3>Enterprise Agentic AI Platform</h3>
+            <p>How would a bank let clients download only their own statements for the past 12 months? I designed a multi-agent workflow to turn that request into specifications, assign tasks and check the deliverable against access rules.</p>
+            <p>Follow the orchestrator as it retries a task, revises the plan or calls a human expert. Explore the proposed AWS architecture and the GEO evaluation method across four pillars.</p>
+            <p class="scope">Fictional scenario · Simulated outcomes · No production deployment</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="/enterprise-agentic-ai/?lang=en">Explore Interactive Architecture</a>
+              <a class="btn btn-secondary" href="https://github.com/xavi092000/enterprise-agentic-ai">View GitHub Repository</a>
+              <a class="fr-link" href="/enterprise-agentic-ai/?lang=fr" lang="fr">Étude en français →</a>
+            </div>
+          </div>
+          <div class="study-art">
+            <img src="/enterprise-agentic-ai/layers.webp" alt="" loading="lazy">
+            <div><a href="/enterprise-agentic-ai/?lang=en#labs"><strong>46</strong> simulations</a><a href="/enterprise-agentic-ai/?lang=en#research"><strong>56</strong> decisions</a><a href="/enterprise-agentic-ai/Review-EN.pdf"><strong>93</strong> references</a></div>
+          </div>
+        </article>
 
-        <p class="section-intro">Review public code and automation in Campaign Attribution and Stockout first. FlowPay metrics are dated cloud-validation results. Stockout gains are reported simulation results. LocaLens is a documentation-only showcase of a private implementation. These projects do not imply that six production services are currently deployed.</p>
-
+        <h3>More engineering projects</h3>
+        <p class="section-intro">Campaign Attribution and Stockout include public code and automation. FlowPay reports dated cloud validation results. Stockout gains come from simulations. LocaLens documents a private implementation.</p>
         <div class="platform-grid">
           <article class="platform-card">
             <div class="platform-index">01 · FlowPay</div>
@@ -786,6 +813,16 @@
                rel="noopener noreferrer">
               Explore LocaLens →
             </a>
+          </article>
+          <article class="platform-card">
+            <div class="platform-index">07 · Customer Churn</div>
+            <h3>GCP Data Engineering</h3>
+            <p>Turn operational records into monthly features for churn analysis. BigQuery transformations reconstruct historical customer states, control joins and check data quality with SQL.</p>
+            <div class="chips">
+              <span class="chip">BigQuery</span><span class="chip">SQL</span>
+              <span class="chip">Historical Modeling</span><span class="chip">Data Quality</span>
+            </div>
+            <a class="platform-link" href="https://github.com/xavi092000/customer-churn-data-engineering-gcp" target="_blank" rel="noopener noreferrer">Explore Customer Churn →</a>
           </article>
         </div>
       </section>
